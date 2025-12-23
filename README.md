@@ -1,36 +1,148 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aluminium Furnace & Dross Plant Management System
+
+A comprehensive frontend management system for aluminium furnace operations, built with Next.js and Tailwind CSS.
+
+## Features
+
+### 📊 Dashboard
+- Real-time KPIs and statistics
+- Production trends and charts
+- Temperature monitoring overview
+- Recent activities feed
+
+### 🏭 Production Reporting
+- Daily production entry forms
+- Shift-based logging (A, B, C)
+- Automatic yield calculations
+- Supervisor approval system
+- Production history tracking
+
+### 👥 Shift Handover
+- Structured handover forms
+- Checklist-based procedures
+- Shift transition tracking
+- Handover history log
+
+### 🌡️ Furnace Temperature & Thermocouple
+- Manual temperature entry
+- Multiple furnace tracking
+- Real-time charts and trends
+- Temperature deviation alerts
+- Historical data visualization
+
+### 🔧 Maintenance Management
+- TRF & REF maintenance checklists
+- Weekly/Monthly/Quarterly schedules
+- Technician assignment
+- Task progress tracking
+- Digital signature capture
+
+### 🚨 Alerts & Scrap Tracking
+- Real-time temperature alerts
+- Customizable alert thresholds
+- Scrap entry module
+- Category-based scrap tracking
+- Supervisor notifications
+
+### 📄 Reports & Export
+- PDF and Excel export
+- Historical logs with filters
+- Audit log tracking
+- Multiple report types
+
+### 📈 Analytics & Management Dashboard
+- Production KPIs
+- Yield and scrap rate analysis
+- Maintenance compliance tracking
+- Performance forecasting placeholder
+
+## Technology Stack
+
+- **Framework**: Next.js 16
+- **Styling**: Tailwind CSS 4
+- **Charts**: Recharts
+- **Icons**: Lucide React
+- **Language**: TypeScript
+
+## Project Structure
+
+```
+myapp/
+├── app/
+│   ├── page.tsx                 # Main dashboard
+│   ├── layout.tsx               # Root layout
+│   ├── globals.css              # Global styles
+│   ├── production/              # Production module
+│   ├── shift-handover/          # Shift handover module
+│   ├── furnace-temperature/     # Temperature module
+│   ├── maintenance/             # Maintenance module
+│   ├── alerts-scrap/            # Alerts & scrap module
+│   ├── reports/                 # Reports module
+│   └── analytics/               # Analytics module
+├── components/
+│   ├── Layout/
+│   │   ├── Sidebar.tsx          # Navigation sidebar
+│   │   └── MainLayout.tsx       # Main layout wrapper
+│   └── Dashboard/
+│       └── StatCard.tsx         # Reusable stat card component
+└── public/                      # Static assets
+```
 
 ## Getting Started
 
-First, run the development server:
+### Installation
+
+```bash
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### Start Production Server
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Features Overview
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### User Roles
+- **Admin**: Full system access
+- **Supervisor**: Approval and oversight
+- **Operators**: Shift operations and data entry
+- **Maintenance Technicians**: Maintenance task management
+- **Management**: Analytics and reporting
 
-## Deploy on Vercel
+### Key Modules
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Dashboard**: Central hub with KPIs and overview
+2. **Production**: Daily production tracking and reporting
+3. **Shift Handover**: Structured shift transitions
+4. **Furnace Temperature**: Real-time temperature monitoring
+5. **Maintenance**: Scheduled maintenance management
+6. **Alerts & Scrap**: Alert system and scrap tracking
+7. **Reports**: Exportable reports in PDF/Excel
+8. **Analytics**: Performance metrics and insights
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+
+- This is a **frontend-only** implementation
+- All data is currently mock/static data
+- No authentication is implemented (starts directly with dashboard)
+- Backend integration can be added later
+
+## License
+
+Private project - All rights reserved
